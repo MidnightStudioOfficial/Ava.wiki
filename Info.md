@@ -1,1 +1,1 @@
-Ava 
+Ava can learn new response from the user Ava uses chatterbot and a custom engine to generate responses here is a diagram of chatterbot:![](https://chatterbot.readthedocs.io/en/latest/_images/dialog-processing-flow.svg)
